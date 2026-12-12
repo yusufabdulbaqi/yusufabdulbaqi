@@ -8,14 +8,14 @@ My approach emphasizes **evidence based model selection over assumption**: sever
 
 ## Featured Projects
 
-### [Opay Review Sentiment Classifier](https://github.com/baqius/opay-sentiment-bert-vs-rf)
+### [Opay Review Sentiment Classifier](https://github.com/yusufabdulbaqi/opay-sentiment-bert-vs-rf)
 Sentiment classification system for fintech app reviews, comparing a fine-tuned BERT model against a TF-IDF + Random Forest baseline. Identified and documented a labeling-scheme limitation (star ratings conflating "neutral" with "mixed sentiment") that explained a performance ceiling neither model could overcome through tuning alone. Deployed as a Streamlit application and a FastAPI service with automated tests, containerized with Docker.
 
 **Live demo:** https://opay-sentiment-bert-vs-rf.streamlit.app/
 **Stack:** PyTorch, Transformers, scikit-learn, FastAPI, Docker, pytest
 
 ---
-### [BaqiusHealth AI](https://github.com/baqius/BaqiusHealth-AI)
+### [BaqiusHealth AI](https://github.com/yusufabdulbaqi/BaqiusHealth-AI)
 AI healthcare assistant that answers questions on symptoms, medications, dosing, and drug interactions, and lets users book in-clinic or telehealth appointments directly from the chat. Designed for reliability: Google Gemini generates streaming responses server-side, while a rule-based clinical engine with emergency-keyword detection takes over on timeouts or quota exhaustion, guarded by a circuit breaker that pauses AI calls after rate-limit errors. Delivered as a full-stack web app with a specialist directory, calendar-based scheduling, and a medication tracker.
 
 **Live demo:** https://baqiushealth-ai-healthcare-assistant-appointment-ca.ai.studio
@@ -23,7 +23,7 @@ AI healthcare assistant that answers questions on symptoms, medications, dosing,
 
 ---
 
-### [Abeokuta 7-Day Weather Forecast](https://github.com/baqius/abeokuta-weather-forecast)
+### [Abeokuta 7-Day Weather Forecast](https://github.com/yusufabdulbaqi/abeokuta-weather-forecast)
 Multi-step temperature forecasting system using a GRU neural network trained on nine years of historical weather data. Outperformed both a persistence baseline and a rolling-mean baseline on mean absolute error, with a deployed dashboard providing live forecasts and seasonally-aware recommendations.
 
 **Live demo:** https://abeokuta-weather-forecast.streamlit.app/
@@ -31,7 +31,7 @@ Multi-step temperature forecasting system using a GRU neural network trained on 
 
 ---
 
-### [AnimalPedia](https://github.com/baqius/animalpedia)
+### [AnimalPedia](https://github.com/yusufabdulbaqi/animalpedia)
 Image classification system identifying 90 animal species via a fine-tuned EfficientNet-B1 model (87% test accuracy), combined with a searchable reference database. Includes a documented breakdown of model strengths and failure modes by species category.
 
 **Live demo:** https://animalpedia.streamlit.app/
@@ -39,7 +39,7 @@ Image classification system identifying 90 animal species via a fine-tuned Effic
 
 ---
 
-### [Fitness Predictor](https://github.com/baqius/Fitness_Predictor)
+### [Fitness Predictor](https://github.com/yusufabdulbaqi/Fitness_Predictor)
 End-to-end health classification system predicting individual fitness status from biometric and lifestyle data, with SHAP-based explainability behind every prediction and a personalized recommendation engine. Model selection was driven by ROC-AUC and generalization behavior rather than raw accuracy, given the asymmetric cost of false negatives in a health context.
 
 **Live demo:** https://baqiusfitnesspredictor.streamlit.app/
@@ -47,14 +47,14 @@ End-to-end health classification system predicting individual fitness status fro
 
 ---
 
-### [Face Detection and Recognition Pipeline](https://github.com/baqius/face-recognition-celebrities)
+### [Face Detection and Recognition Pipeline](https://github.com/yusufabdulbaqi/face-recognition-celebrities)
 Few-shot face recognition system built on MTCNN for detection and a VGGFace2-pretrained embedding model for identity matching — achieving working recognition from as few as five reference images per identity, with no model training required.
 
 **Stack:** PyTorch, facenet-pytorch, OpenCV
 
 ---
 
-### [Credit Card Customer Segmentation](https://github.com/baqius/credit-card-clustering)
+### [Credit Card Customer Segmentation](https://github.com/yusufabdulbaqi/credit-card-clustering)
 Unsupervised segmentation of approximately 9,000 credit card holders into four behavioral clusters using K-Means, with each segment translated into a concrete business recommendation (retention, re-engagement, upsell strategy).
 
 **Stack:** scikit-learn, Plotly
