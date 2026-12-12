@@ -47,14 +47,14 @@ End-to-end health classification system predicting individual fitness status fro
 
 ---
 
-### [Face Detection and Recognition Pipeline](https://github.com/yusufabdulbaqi/face-recognition-celebrities)
+### [Face Detection and Recognition Pipeline](https://github.com/yusufabdulbaqi/Face-Detection-and-Recognition-of-Celebrities)
 Few-shot face recognition system built on MTCNN for detection and a VGGFace2-pretrained embedding model for identity matching — achieving working recognition from as few as five reference images per identity, with no model training required.
 
 **Stack:** PyTorch, facenet-pytorch, OpenCV
 
 ---
 
-### [Credit Card Customer Segmentation](https://github.com/yusufabdulbaqi/credit-card-clustering)
+### [Credit Card Customer Segmentation](https://github.com/yusufabdulbaqi/Credit-Card-Customer_Segmentation)
 Unsupervised segmentation of approximately 9,000 credit card holders into four behavioral clusters using K-Means, with each segment translated into a concrete business recommendation (retention, re-engagement, upsell strategy).
 
 **Stack:** scikit-learn, Plotly
